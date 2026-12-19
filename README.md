@@ -1,7 +1,8 @@
 ## Hi there 👋
-CS student in SCUT.
+
 ![Scholarpei's GitHub stats](https://github-readme-stats.vercel.app/api?username=Scholarpei)
 
+CS student in SCUT.
 
 
 <!--
